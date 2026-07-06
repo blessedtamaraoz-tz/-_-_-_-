@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-playfair);
+  --font-mono: var(--font-geist-mono);
+
+  /* Custom palette — Altai Guest House (light turquoise theme) */
+  --color-cream: #E6F5F2;
+  --color-cream-dark: #D0EDE8;
+  --color-honey: #C4956A;
+  --color-honey-light: #D4AD85;
+  --color-honey-dark: #A87B52;
+  --color-turquoise: #0FA396;
+  --color-turquoise-light: #1AB8AA;
+  --color-turquoise-dark: #0C8A7F;
+  --color-turquoise-glow: rgba(15, 163, 150, 0.1);
+  --color-forest: #134E48;
+  --color-forest-light: #1A6B62;
+  --color-forest-dark: #0C3632;
+  --color-text: #1E3B3B;
+  --color-text-muted: #3D6363;
+  --color-text-light: #6A9696;
+  --color-smoky: #7BA8A3;
+  --color-smoky-light: #A3CEC9;
+  --color-smoky-dark: #4E8780;
+  --color-stone: #8AADA9;
+  --color-stone-light: #B2D4D0;
+  --color-border-custom: rgba(15, 163, 150, 0.12);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: #E6F5F2;
+  --foreground: #1E3B3B;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background-color: #E6F5F2;
+  color: #1E3B3B;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Heading font */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), Georgia, serif;
+  color: #134E48;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #E6F5F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #5DD9CD;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0FA396;
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(15, 163, 150, 0.3);
+  color: #134E48;
+}
+
+/* Hide scrollbar for certain elements */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

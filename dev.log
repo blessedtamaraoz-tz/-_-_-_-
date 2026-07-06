@@ -1,0 +1,68 @@
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.8.147:3000
+- Environments: .env
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+✓ Ready in 1066ms
+○ Compiling / ...
+ GET / 200 in 1785ms (compile: 1450ms, render: 335ms)
+ GET / 200 in 53ms (compile: 3ms, render: 50ms)
+ GET / 200 in 81ms (compile: 5ms, render: 76ms)
+ GET / 200 in 78ms (compile: 4ms, render: 74ms)
+✓ Compiled in 316ms
+✓ Compiled in 81ms
+✓ Compiled in 118ms
+✓ Compiled in 56ms
+✓ Compiled in 47ms
+ GET / 200 in 260ms (compile: 43ms, render: 217ms)
+ GET / 200 in 74ms (compile: 3ms, render: 71ms)
+ GET / 200 in 93ms (compile: 3ms, render: 89ms)
+✓ Compiled in 128ms
+ GET / 200 in 264ms (compile: 36ms, render: 228ms)
+ GET / 200 in 70ms (compile: 5ms, render: 65ms)
+ GET / 200 in 70ms (compile: 6ms, render: 64ms)
+✓ Compiled in 189ms
+ GET / 200 in 239ms (compile: 40ms, render: 200ms)
+ GET / 200 in 66ms (compile: 4ms, render: 63ms)
+ GET / 200 in 68ms (compile: 5ms, render: 64ms)
+✓ Compiled in 138ms
+ GET / 200 in 248ms (compile: 41ms, render: 206ms)
+ GET / 200 in 60ms (compile: 4ms, render: 56ms)
+ GET / 200 in 77ms (compile: 5ms, render: 72ms)
+✓ Compiled in 212ms
+ GET / 200 in 233ms (compile: 41ms, render: 191ms)
+ GET / 200 in 65ms (compile: 4ms, render: 62ms)
+ GET / 200 in 83ms (compile: 8ms, render: 75ms)
+✓ Compiled in 146ms
+ GET / 200 in 268ms (compile: 47ms, render: 222ms)
+ GET / 200 in 68ms (compile: 4ms, render: 64ms)
+ GET / 200 in 72ms (compile: 3ms, render: 69ms)
+✓ Compiled in 156ms
+ GET / 200 in 256ms (compile: 45ms, render: 211ms)
+ GET / 200 in 89ms (compile: 4ms, render: 85ms)
+ GET / 200 in 62ms (compile: 3ms, render: 59ms)
+ GET / 200 in 48ms (compile: 2ms, render: 45ms)
+✓ Compiled in 138ms
+ GET / 200 in 228ms (compile: 38ms, render: 190ms)
+ GET / 200 in 105ms (compile: 3ms, render: 102ms)
+ GET / 200 in 68ms (compile: 4ms, render: 64ms)
+✓ Compiled in 165ms
+✓ Compiled in 58ms
+ GET / 200 in 285ms (compile: 59ms, render: 226ms)
+ GET / 200 in 72ms (compile: 4ms, render: 68ms)
+ GET / 200 in 70ms (compile: 5ms, render: 65ms)
+✓ Compiled in 241ms
+✓ Compiled in 103ms
+ GET / 200 in 238ms (compile: 45ms, render: 194ms)
+ GET / 200 in 66ms (compile: 4ms, render: 62ms)
+ GET / 200 in 70ms (compile: 5ms, render: 65ms)
+✓ Compiled in 163ms
+ GET / 200 in 256ms (compile: 45ms, render: 212ms)
+ GET / 200 in 78ms (compile: 4ms, render: 74ms)
+ GET / 200 in 70ms (compile: 6ms, render: 65ms)
